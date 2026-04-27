@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kristopher Caritos - Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f1f5f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .projects a {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 8px 14px;
+            background: #2563eb;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .projects a:hover {
+            background: #1e40af;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+            border: 3px solid #2563eb;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .full {
+                grid-column: span 2;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Kristopher Caritos</h1>
+    <p>IT Graduate | Aspiring Service Desk Analyst</p>
+    <p>📍 San Pedro, Laguna | 📞 0908-661-9278</p>
+    <p>✉️ caritoskris737@gmail.com</p>
+</header>
+
+<div class="container">
+
+    <div class="profile">
+        <img src="https://via.placeholder.com/150" alt="Profile Photo">
+        <p>Motivated IT graduate focused on troubleshooting, technical support, and system development.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card full">
+            <h2>Professional Summary</h2>
+            <p>
+                Fresh IT graduate with hands-on experience in web development, IT internship, and content moderation.
+                Strong in troubleshooting, Excel, and system development. Seeking an entry-level IT or Service Desk role.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Work Experience</h2>
+            <p><b>Content Moderator – Teleperformance (6 months)</b></p>
+            <ul>
+                <li>Reviewed and moderated user-generated content</li>
+                <li>Ensured compliance with platform policies</li>
+                <li>Maintained high accuracy and quality standards</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Internship</h2>
+            <p><b>IT Intern – Devkenetics</b></p>
+            <ul>
+                <li>Created blog pages and digital content</li>
+                <li>Edited videos and managed social media content</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Education</h2>
+            <p>BS Information Technology – Lyceum of Alabang (2021–2025)</p>
+        </div>
+
+        <div class="card">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>Python, C</li>
+                <li>MySQL</li>
+                <li>Microsoft Excel</li>
+                <li>Networking Basics</li>
+            </ul>
+        </div>
+
+        <div class="card projects full">
+            <h2>Projects</h2>
+
+            <p><b>Enrollment System</b></p>
+            <a href="https://github.com/caritos-kristopher-BSIT32E3/NewRepo.git" target="_blank">View Project</a>
+
+            <p><b>Inventory System</b></p>
+            <a href="https://github.com/caritos-kristopher-BSIT32E3/Inventory-module.git" target="_blank">View Project</a>
+
+            <p><b>POS System</b></p>
+            <a href="https://github.com/caritos-kristopher-BSIT32E3/POS_SYSTEM.git" target="_blank">View Project</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Kristopher Caritos | Portfolio
+</footer>
+
+</body>
+</html>
